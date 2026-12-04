@@ -1,0 +1,5 @@
+Even-or-Odd-checker.c --> main1
+Number-Sorter.c --> main2
+pentest.c --> main3
+restaurante.c --> main4
+
