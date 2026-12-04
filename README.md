@@ -1,4 +1,4 @@
-#C-Lab
+C-Lab
 
 Um laboratório de estudos e experimentação desenvolvido em linguagem C.
 
@@ -22,5 +22,3 @@ Objetivos
 Status: Em desenvolvimento.
 
 Este repositório será atualizado conforme novos conhecimentos e funcionalidades forem implementados.
-
-![imagem do projeto](img/Captura.png)
