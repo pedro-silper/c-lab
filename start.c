@@ -12,6 +12,7 @@ int main(){
 	printf("   [03] Pentest\n");
 	printf("   [04] Restaurante\n");
 	printf("   [05] Tabuada\n");
+	printf("   [06] Numero valido\n");
 	printf("   [00] Sair\n");
 	printf("---========================---\n");
 
@@ -37,7 +38,9 @@ int main(){
 		case 05:
 			system("./scripts/tabuada");
 			break;
-
+		case 06:
+			system("./scripts/numerovalido");
+			break;
 		default:
 			printf("Opcao invalida");
 	}
